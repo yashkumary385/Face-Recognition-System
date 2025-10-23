@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+myenv/
+.env
+
+# Dataset & large files
+dataset/
+encodings.pickle
+*.h5
+*.pt
+
+# IDE / OS
+.vscode/
+.DS_Store
